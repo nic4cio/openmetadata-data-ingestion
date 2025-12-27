@@ -1,0 +1,25 @@
+## execute docker compose 
+
+docker compose -f docker-compose-postgres.yml up -d 
+
+
+## postgresql bash 
+
+docker ps 
+
+docker exec -it <docker-container-id> bash
+
+psql -U postgres 
+
+\du
+
+\list
+
+cd sql_scripts
+
+psql -U user_name -d database_name < file.sql
+psql -U user_name -d database_name -f file.sql
+
+\dt
+
+\d tiktok
